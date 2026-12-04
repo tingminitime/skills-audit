@@ -1,0 +1,50 @@
+{
+  "id": "vercel-labs/agent-skills/deploy-to-vercel",
+  "source": "vercel-labs/agent-skills",
+  "slug": "deploy-to-vercel",
+  "audits": [
+    {
+      "provider": "Gen Agent Trust Hub",
+      "slug": "agent-trust-hub",
+      "status": "pass",
+      "summary": "This skill facilitates project deployment to Vercel, utilizing the Vercel CLI or specialized fallback scripts to package and upload application code. It includes standard security practices such as excluding sensitive environment files and requesting user confirmation for git operations.",
+      "auditedAt": "2026-10-28T20:35:13.237Z",
+      "riskLevel": "SAFE",
+      "categories": [
+        "EXTERNAL_DOWNLOADS",
+        "COMMAND_EXECUTION"
+      ]
+    },
+    {
+      "provider": "Socket",
+      "slug": "socket",
+      "status": "pass",
+      "summary": "No alerts",
+      "auditedAt": "2026-10-28T20:36:35.287Z"
+    },
+    {
+      "provider": "Snyk",
+      "slug": "snyk",
+      "status": "warn",
+      "summary": "Risk: MEDIUM · 1 issue",
+      "auditedAt": "2026-10-28T20:35:00.794677+00:00",
+      "riskLevel": "MEDIUM"
+    },
+    {
+      "provider": "Runlayer",
+      "slug": "runlayer",
+      "status": "warn",
+      "summary": "3/3 files flagged",
+      "auditedAt": "2026-03-06T14:34:33.006Z",
+      "riskLevel": "MEDIUM"
+    },
+    {
+      "provider": "ZeroLeaks",
+      "slug": "zeroleaks",
+      "status": "pass",
+      "summary": "Score: 93/100 · 2 sections analyzed",
+      "auditedAt": "2026-04-16T15:34:11.288Z",
+      "riskLevel": "NONE"
+    }
+  ]
+}

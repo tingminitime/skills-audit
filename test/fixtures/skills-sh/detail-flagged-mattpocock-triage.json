@@ -1,0 +1,36 @@
+{
+  "id": "mattpocock/skills/triage",
+  "source": "mattpocock/skills",
+  "slug": "triage",
+  "audits": [
+    {
+      "provider": "Gen Agent Trust Hub",
+      "slug": "agent-trust-hub",
+      "status": "warn",
+      "summary": "The skill manages issue and PR triage by interacting with GitHub and the local codebase. It is vulnerable to indirect prompt injection from issue/PR content and involves the risky practice of executing code from untrusted external pull requests to verify them.",
+      "auditedAt": "2026-09-29T18:59:02.907Z",
+      "riskLevel": "MEDIUM",
+      "categories": [
+        "INDIRECT_PROMPT_INJECTION",
+        "DYNAMIC_EXECUTION",
+        "COMMAND_EXECUTION",
+        "REMOTE_CODE_EXECUTION"
+      ]
+    },
+    {
+      "provider": "Socket",
+      "slug": "socket",
+      "status": "pass",
+      "summary": "No alerts",
+      "auditedAt": "2026-09-29T18:58:48.725Z"
+    },
+    {
+      "provider": "Snyk",
+      "slug": "snyk",
+      "status": "warn",
+      "summary": "Risk: MEDIUM · 1 issue",
+      "auditedAt": "2026-09-29T18:58:16.124831+00:00",
+      "riskLevel": "MEDIUM"
+    }
+  ]
+}

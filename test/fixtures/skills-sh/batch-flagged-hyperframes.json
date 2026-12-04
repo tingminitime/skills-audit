@@ -1,0 +1,34 @@
+{
+  "media-use": {
+    "ath": {
+      "risk": "safe",
+      "analyzedAt": "2026-12-03T20:25:02.121Z"
+    },
+    "socket": {
+      "risk": "critical",
+      "alerts": 1,
+      "score": 36,
+      "analyzedAt": "2026-12-02T20:24:41.326Z"
+    },
+    "snyk": {
+      "risk": "medium",
+      "analyzedAt": "2026-12-03T20:23:48.359392+00:00"
+    }
+  },
+  "hyperframes-cli": {
+    "ath": {
+      "risk": "safe",
+      "analyzedAt": "2026-12-02T20:24:06.536Z"
+    },
+    "socket": {
+      "risk": "safe",
+      "alerts": 0,
+      "score": 90,
+      "analyzedAt": "2026-12-03T20:24:14.279Z"
+    },
+    "snyk": {
+      "risk": "medium",
+      "analyzedAt": "2026-12-02T20:24:03.316471+00:00"
+    }
+  }
+}

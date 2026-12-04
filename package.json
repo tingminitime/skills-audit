@@ -1,0 +1,30 @@
+{
+  "name": "skills-audit",
+  "version": "0.1.0",
+  "description": "List the skills.sh security audit results for your installed global and project agent skills.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "skills-audit": "./dist/main.js"
+  },
+  "files": [
+    "dist",
+    "README.zh-TW.md"
+  ],
+  "engines": {
+    "node": ">=22.20.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json && node -e \"require('node:fs').chmodSync('dist/main.js', 0o755)\"",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\""
+  },
+  "dependencies": {
+    "skills": "^1.10.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2"
+  }
+}

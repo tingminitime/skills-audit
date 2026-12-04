@@ -1,0 +1,35 @@
+{
+  "id": "101-skills/superpowers/ai-image-generation",
+  "source": "101-skills/superpowers",
+  "slug": "ai-image-generation",
+  "audits": [
+    {
+      "provider": "Gen Agent Trust Hub",
+      "slug": "agent-trust-hub",
+      "status": "pass",
+      "summary": "The skill provides a set of tools and examples for generating AI images using the inference.sh platform. It uses a scoped configuration to limit command execution to the platform's official CLI tool.",
+      "auditedAt": "2026-11-18T20:26:12.380Z",
+      "riskLevel": "SAFE",
+      "categories": [
+        "EXTERNAL_DOWNLOADS",
+        "COMMAND_EXECUTION",
+        "INDIRECT_PROMPT_INJECTION"
+      ]
+    },
+    {
+      "provider": "Socket",
+      "slug": "socket",
+      "status": "pass",
+      "summary": "No alerts",
+      "auditedAt": "2026-11-19T20:26:45.659Z"
+    },
+    {
+      "provider": "Snyk",
+      "slug": "snyk",
+      "status": "fail",
+      "summary": "Risk: CRITICAL · 1 issue",
+      "auditedAt": "2026-11-18T20:26:00.913578+00:00",
+      "riskLevel": "CRITICAL"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "heygen-com/hyperframes/media-use",
+  "source": "heygen-com/hyperframes",
+  "slug": "media-use",
+  "audits": [
+    {
+      "provider": "Gen Agent Trust Hub",
+      "slug": "agent-trust-hub",
+      "status": "pass",
+      "summary": "The skill can run commands on the local system and read stored API tokens to process and generate media assets. It includes several security measures to prevent unauthorized access to system files and mitigate command injection risks. Use credentials with limited scope.",
+      "auditedAt": "2026-12-03T20:25:02.121Z",
+      "riskLevel": "SAFE",
+      "categories": [
+        "COMMAND_EXECUTION",
+        "DATA_EXFILTRATION",
+        "EXTERNAL_DOWNLOADS",
+        "DYNAMIC_EXECUTION"
+      ]
+    },
+    {
+      "provider": "Socket",
+      "slug": "socket",
+      "status": "warn",
+      "summary": "1 alert: gptAnomaly",
+      "auditedAt": "2026-12-02T20:24:41.326Z"
+    },
+    {
+      "provider": "Snyk",
+      "slug": "snyk",
+      "status": "warn",
+      "summary": "Risk: MEDIUM · 2 issues",
+      "auditedAt": "2026-12-03T20:23:48.359392+00:00",
+      "riskLevel": "MEDIUM"
+    }
+  ]
+}
