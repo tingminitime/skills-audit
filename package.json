@@ -3,9 +3,17 @@
   "version": "0.1.0",
   "description": "List the skills.sh security audit results for your installed global and project agent skills.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tingminitime/skills-audit.git"
+  },
+  "homepage": "https://github.com/tingminitime/skills-audit#readme",
+  "bugs": {
+    "url": "https://github.com/tingminitime/skills-audit/issues"
+  },
   "type": "module",
   "bin": {
-    "skills-audit": "./dist/main.js"
+    "skills-audit": "dist/main.js"
   },
   "files": [
     "dist",
